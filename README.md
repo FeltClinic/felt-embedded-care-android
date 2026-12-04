@@ -152,4 +152,4 @@ its own provider class, so it no longer conflicts with yours.
 ## Support
 
 - **Slack:** we share a Slack Connect channel with you, usually `#<company name>-felt`.
-- **Email:** sid (at) feltclinic.com, josh (at) feltclinic.com or daniel (at) feltclinic.com.
+- **Email:** sid (at) feltclinic.com, josh (at) feltclinic.com or eng-team (at) feltclinic.com.
